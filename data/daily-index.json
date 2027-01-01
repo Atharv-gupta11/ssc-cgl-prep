@@ -1,5 +1,10 @@
 [
   {
+    "date": "2027-01-01",
+    "newsPdf": "/pdf/2027-01-01-news.html",
+    "vocabPdf": "/pdf/2027-01-01-vocab.html"
+  },
+  {
     "date": "2026-12-31",
     "newsPdf": "/pdf/2026-12-31-news.html",
     "vocabPdf": "/pdf/2026-12-31-vocab.html"
